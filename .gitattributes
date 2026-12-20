@@ -1,0 +1,7 @@
+* text=auto
+*.cpp text eol=crlf
+*.h text eol=crlf
+*.hlsl text eol=crlf
+*.hlsli text eol=crlf
+*.vcxproj text eol=crlf
+*.filters text eol=crlf

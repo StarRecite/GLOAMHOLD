@@ -1,0 +1,398 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ca8db578-3b6f-4c8a-a824-a60411e0fabd}</ProjectGuid>
+    <RootNamespace>Syusyokusakuhinn</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64' Or '$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetName>Syusyokusakuhinn</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)third_party\assimp\include;$(ProjectDir)third_party\directxtk\include;$(VC_IncludePath);$(WindowsSDK_IncludePath);$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)third_party\assimp\lib\x64\Debug;$(ProjectDir)third_party\directxtk\lib\x64\Debug;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(ProjectDir)third_party\assimp\include;$(ProjectDir)third_party\directxtk\include;$(VC_IncludePath);$(WindowsSDK_IncludePath);$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)third_party\assimp\lib\x64\Release;$(ProjectDir)third_party\directxtk\lib\x64\Release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Header;$(ProjectDir)Header\imgui;$(ProjectDir)Header\object;$(ProjectDir)Header\renderer;$(ProjectDir)Header\scene;$(ProjectDir)Header\system;$(ProjectDir)Header\utility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Header;$(ProjectDir)Header\imgui;$(ProjectDir)Header\object;$(ProjectDir)Header\renderer;$(ProjectDir)Header\scene;$(ProjectDir)Header\system;$(ProjectDir)Header\utility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>$(ProjectDir)Header;$(ProjectDir)Header\imgui;$(ProjectDir)Header\object;$(ProjectDir)Header\renderer;$(ProjectDir)Header\scene;$(ProjectDir)Header\system;$(ProjectDir)Header\utility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>$(ProjectDir)Header;$(ProjectDir)Header\imgui;$(ProjectDir)Header\object;$(ProjectDir)Header\renderer;$(ProjectDir)Header\scene;$(ProjectDir)Header\system;$(ProjectDir)Header\utility;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+	<ClCompile Include="Source\development\DebugBridge.cpp" />
+    <ClCompile Include="Source\development\GameVersionComparison.cpp" />
+	<ClCompile Include="Source\development\CombatAnalysis.cpp" />
+	<ClCompile Include="Source\development\ParameterRegistry.cpp" />
+	<ClCompile Include="Source\development\StageObjectEditor.cpp" />
+    <ClCompile Include="Source\system\Application.cpp" />
+    <ClCompile Include="Source\renderer\AssimpPerse.cpp" />
+    <ClCompile Include="Source\renderer\CpuSkinnedMesh.cpp">
+      <!-- CPU skinning is the numeric hot path. Keep symbols, but compile this translation unit at full speed in Debug. -->
+      <Optimization Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Default</BasicRuntimeChecks>
+      <InlineFunctionExpansion Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">AnySuitable</InlineFunctionExpansion>
+      <SupportJustMyCode Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</SupportJustMyCode>
+      <DebugInformationFormat Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ProgramDatabase</DebugInformationFormat>
+      <!-- Put the hot-path switches last so cl.exe receives the effective optimization switches. -->
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">/O2 /Ob2 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Source\utility\SceneLighting.cpp" />
+    <ClCompile Include="Source\utility\PlayerPoseAnimation.cpp" />
+    <ClCompile Include="Source\scene\AnimationEditorScene.cpp" />
+    <ClCompile Include="Source\system\Camera.cpp" />
+    <ClCompile Include="Source\utility\Collision.cpp" />
+    <ClCompile Include="Source\imgui\DebugTuningOverlay.cpp">
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui.cpp" />
+    <ClCompile Include="Source\imgui\imgui\imgui_draw.cpp" />
+    <ClCompile Include="Source\imgui\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="Source\imgui\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="Source\imgui\imgui\imgui_tables.cpp" />
+    <ClCompile Include="Source\imgui\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="Source\system\Game.cpp" />
+    <ClCompile Include="Source\development\FeedbackValidation.cpp" />
+    <ClCompile Include="Source\utility\GameTuning.cpp" />
+    <ClCompile Include="Source\object\Enemy.cpp" />
+    <ClCompile Include="Source\object\FieldGround.cpp" />
+	<ClCompile Include="Source\object\FlameTorch.cpp" />
+    <ClCompile Include="Source\object\BloodEffect.cpp" />
+    <ClCompile Include="Source\object\WeaponContactEffect.cpp" />
+    <ClCompile Include="Source\renderer\AttackMotionBlur.cpp" />
+	<ClCompile Include="Source\object\CharacterTorchShadow.cpp" />
+    <ClCompile Include="Source\object\HunterPlayer.cpp" />
+    <ClCompile Include="Source\system\input.cpp" />
+    <ClCompile Include="Source\system\main.cpp" />
+    <ClCompile Include="Source\object\Object.cpp" />
+    <ClCompile Include="Source\renderer\Renderer.cpp" />
+    <ClCompile Include="Source\imgui\RuntimeDebugTool.cpp" />
+    <ClCompile Include="Source\scene\ResultScene.cpp" />
+	<ClCompile Include="Source\scene\LoadingScene.cpp" />
+    <ClCompile Include="Source\scene\Scene.cpp" />
+    <ClCompile Include="Source\renderer\Shader.cpp" />
+    <ClCompile Include="Source\system\sound.cpp" />
+    <ClCompile Include="Source\scene\Stage1Scene.cpp" />
+    <ClCompile Include="Source\renderer\StaticMesh.cpp" />
+    <ClCompile Include="Source\renderer\PbrMaterial.cpp" />
+    <ClCompile Include="Source\renderer\PbrTuning.cpp" />
+    <ClCompile Include="Source\renderer\PbrRender.cpp" />
+    <ClCompile Include="Source\renderer\PbrEnvironment.cpp" />
+    <ClCompile Include="Source\renderer\stb_image.cpp" />
+    <ClCompile Include="Source\renderer\Texture.cpp" />
+    <ClCompile Include="Source\renderer\Texture2D.cpp" />
+    <ClCompile Include="Source\scene\TitleScene.cpp" />
+    <ClCompile Include="Source\utility\utility.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+	<ClInclude Include="Header\development\DebugBridge.h" />
+	<ClInclude Include="Header\development\CombatAnalysis.h" />
+	<ClInclude Include="Header\development\ParameterRegistry.h" />
+	<ClInclude Include="Header\development\StageObjectEditor.h" />
+	<ClInclude Include="Header\development\EditorPersistence.h" />
+    <ClInclude Include="Header\system\Application.h" />
+    <ClInclude Include="Header\renderer\AssimpPerse.h" />
+    <ClInclude Include="Header\renderer\CpuSkinnedMesh.h" />
+    <ClInclude Include="Header\utility\PlayerPoseAnimation.h" />
+    <ClInclude Include="Header\utility\EnemyAnimationAssets.h" />
+    <ClInclude Include="Header\utility\PoseGizmoMath.h" />
+    <ClInclude Include="Header\utility\SwordTrajectory.h" />
+    <ClInclude Include="Source\renderer\SwordTrajectoryPose.inl" />
+    <ClInclude Include="Source\renderer\DirectionalFootPlant.inl" />
+    <ClInclude Include="Source\renderer\LocomotionBlendSpacePose.inl" />
+    <ClInclude Include="Source\scene\AnimationWorkshopTrajectory.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryChecks.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryCapture.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryInput.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryInputResults.inl" />
+    <ClInclude Include="Source\scene\AnimationWorkshopGizmo.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopGizmoChecks.inl" />
+    <ClInclude Include="Tools\Validation\BlendSpaceReview.inl" />
+    <ClInclude Include="Header\utility\PlayerModelAssets.h" />
+    <ClInclude Include="Header\utility\MainPlayerMotionPaths.h" />
+    <ClInclude Include="Header\utility\AnimationTransition.h" />
+    <ClInclude Include="Header\utility\PlayerCombo.h" />
+    <ClInclude Include="Header\utility\AnimationDeadBlend.h" />
+    <ClInclude Include="Header\utility\AnimationTimeMap.h" />
+    <ClInclude Include="Header\utility\PlayerDefense.h" />
+    <ClInclude Include="Header\utility\SwordImpactShake.h" />
+    <ClInclude Include="Header\scene\AnimationEditorScene.h" />
+    <ClInclude Include="Header\renderer\StageResourceCache.h" />
+    <ClInclude Include="Header\utility\PointLighting.h" />
+    <ClInclude Include="Header\utility\PlayerFillLight.h" />
+    <ClInclude Include="Header\utility\PlayerWeaponAttachment.h" />
+    <ClInclude Include="Header\utility\PlayerTurning.h" />
+    <ClInclude Include="Header\utility\LocomotionPhase.h" />
+    <ClInclude Include="Header\utility\LocomotionBlendSpace.h" />
+    <ClInclude Include="Header\utility\PlayerWeaponVisual.h" />
+    <ClInclude Include="Header\utility\LegacyHunterSwordMask.h" />
+    <ClInclude Include="Header\utility\HunterSwordDetailMask.h" />
+    <ClInclude Include="Header\utility\SceneLighting.h" />
+    <ClInclude Include="Header\system\Camera.h" />
+    <ClInclude Include="Header\utility\Collision.h" />
+    <ClInclude Include="Header\utility\ActorBodyCollision.h" />
+    <ClInclude Include="Header\utility\RandomDungeon.h" />
+    <ClInclude Include="Header\imgui\DebugTuningOverlay.h" />
+    <ClInclude Include="Header\imgui\imgui\imconfig.h" />
+    <ClInclude Include="Header\imgui\imgui\imgui.h" />
+    <ClInclude Include="Header\imgui\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="Header\imgui\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="Header\imgui\imgui\imgui_internal.h" />
+    <ClInclude Include="Header\imgui\imgui\imstb_rectpack.h" />
+    <ClInclude Include="Header\imgui\imgui\imstb_textedit.h" />
+    <ClInclude Include="Header\imgui\imgui\imstb_truetype.h" />
+    <ClInclude Include="Header\system\Game.h" />
+    <ClInclude Include="Header\system\SceneTransition.h" />
+    <ClInclude Include="Header\utility\GameTuning.h" />
+    <ClInclude Include="Header\object\Enemy.h" />
+    <ClInclude Include="Header\object\EnemySensing.h" />
+    <ClInclude Include="Header\object\FieldGround.h" />
+	<ClInclude Include="Header\object\FlameTorch.h" />
+	<ClInclude Include="Header\object\DungeonTorchSet.h" />
+    <ClInclude Include="Header\object\BloodEffect.h" />
+    <ClInclude Include="Header\object\WeaponContactEffect.h" />
+    <ClInclude Include="Header\renderer\AttackMotionBlur.h" />
+    <ClInclude Include="Header\utility\WeaponContact.h" />
+    <ClInclude Include="Header\utility\PlayerGrounding.h" />
+    <ClInclude Include="Header\utility\WeaponImpactAudio.h" />
+    <ClInclude Include="Header\utility\BloodSimulation.h" />
+    <ClInclude Include="Header\utility\BodyBloodSurface.h" />
+    <ClInclude Include="Header\utility\SurfaceCollision.h" />
+	<ClInclude Include="Header\object\CharacterTorchShadow.h" />
+    <ClInclude Include="Header\object\HunterPlayer.h" />
+    <ClInclude Include="Header\renderer\IndexBuffer.h" />
+    <ClInclude Include="Header\system\input.h" />
+    <ClInclude Include="Header\system\main.h" />
+    <ClInclude Include="Header\renderer\Material.h" />
+    <ClInclude Include="Header\renderer\PbrMaterial.h" />
+    <ClInclude Include="Header\renderer\PbrTuning.h" />
+    <ClInclude Include="Header\renderer\PbrRender.h" />
+    <ClInclude Include="Header\renderer\PbrEnvironment.h" />
+    <ClInclude Include="Header\renderer\Mesh.h" />
+    <ClInclude Include="Header\renderer\MeshRenderer.h" />
+    <ClInclude Include="Header\object\Object.h" />
+    <ClInclude Include="Header\renderer\Renderer.h" />
+    <ClInclude Include="Header\imgui\RuntimeDebugTool.h" />
+    <ClInclude Include="Header\scene\ResultScene.h" />
+	<ClInclude Include="Header\scene\LoadingScene.h" />
+    <ClInclude Include="Header\scene\Scene.h" />
+    <ClInclude Include="Header\renderer\Shader.h" />
+    <ClInclude Include="Header\system\sound.h" />
+    <ClInclude Include="Header\scene\Stage1Scene.h" />
+    <ClInclude Include="Header\renderer\StaticMesh.h" />
+    <ClInclude Include="Header\renderer\stb_image.h" />
+    <ClInclude Include="Header\renderer\Texture.h" />
+    <ClInclude Include="Header\renderer\Texture2D.h" />
+    <ClInclude Include="Header\scene\TitleScene.h" />
+    <ClInclude Include="Header\utility\utility.h" />
+    <ClInclude Include="Header\renderer\VertexBuffer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Shader\common.hlsl">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </FxCompile>
+    <FxCompile Include="Shader\bloodPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\bloodVS.hlsl"><ShaderType>Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\weaponSparkPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\attackMotionBlurPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\previewClayVS.hlsl"><ShaderType>Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\previewClayPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\litTexturePS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+	  <ShaderModel>5.0</ShaderModel>
+    </FxCompile>
+	<FxCompile Include="Shader\wallCullPointLightsPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\wallPbrPointLightsPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\pbrShadowAlphaPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\pbrScreenEffectsPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\flameVS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\flamePS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\flameFluidCS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\characterTorchShadowVS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\characterTorchShadowPS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\fullscreenVS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\bloomExtractPS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\bloomBlurPS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+	<FxCompile Include="Shader\bloomCompositePS.hlsl"><ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType><ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\litTextureVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+	  <ShaderModel>5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Shader\dungeonWallVS.hlsl"><ShaderType>Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\dungeonWallShadowVS.hlsl"><ShaderType>Vertex</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\shadowDepthVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+	  <ShaderModel>5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Shader\unlitTexturePS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Shader\stageExteriorPS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Shader\bossFogPS.hlsl"><ShaderType>Pixel</ShaderType><ShaderModel>5.0</ShaderModel></FxCompile>
+    <FxCompile Include="Shader\unlitTextureVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Source\object\Attack1FullBody.inl" />
+    <None Include="Shader\pointLightLimits.hlsli" />
+    <None Include="Shader\bloodMask.hlsli" />
+    <None Include="Shader\modelPbr.hlsli" />
+    <None Include="Shader\pbrTuningBuffers.hlsli" />
+    <None Include="Shader\pbrTuningMaterialLayout.hlsli" />
+    <None Include="Shader\pbrTuningSceneLayout.hlsli" />
+    <None Include="Shader\pbrTuningLighting.hlsli" />
+    <None Include="Shader\pbrTuningExtras.hlsli" />
+    <None Include="Shader\pbrTuningScreen.hlsli" />
+    <None Include="Shader\pbrTuningEnvironment.hlsli" />
+    <None Include="Shader\pbrColorSpace.hlsli" />
+    <None Include="Shader\pbrTuningPost.hlsli" />
+    <None Include="Source\imgui\PbrTuningPanel.inl" />
+    <None Include="Source\renderer\Attack1FullBodyPose.inl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ItemGroup>
+    <ClInclude Include="Header\development\GameVersionComparison.h" />
+    <ClInclude Include="Header\development\VersionComparisonProcess.h" />
+  </ItemGroup>
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="Tools\Build\RuntimeAssets.targets" />
+  </ImportGroup>
+</Project>
+

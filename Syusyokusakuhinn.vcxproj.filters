@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="References">
+      <UniqueIdentifier>{4A17AB28-EB03-420B-AD2A-63CD37A20D11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="External Dependencies">
+      <UniqueIdentifier>{B96F4D1C-3BE5-43D0-92D7-7D2DF01841D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{08A27345-341C-47F8-B702-7C4B8E15DCE5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header">
+      <UniqueIdentifier>{A2358766-34A5-4682-A925-E91AE82ED00C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader">
+      <UniqueIdentifier>{C15F7F98-456E-4B05-974C-8A0A50F3CD5B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\imgui">
+      <UniqueIdentifier>{0A26FAC2-D466-4000-91C6-C4AB224FB23C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\object">
+      <UniqueIdentifier>{19DEFFAC-DA38-40BF-8EAB-9D3C81EE11AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\renderer">
+      <UniqueIdentifier>{C3D8F7A9-502D-438C-AD82-22EF09FE3777}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\scene">
+      <UniqueIdentifier>{9D99F9D8-CD69-43F7-BC10-9EC29D1F047D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\system">
+      <UniqueIdentifier>{62591733-2A18-47B4-BE88-222CA5F3B5AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\utility">
+      <UniqueIdentifier>{25EA7544-6B03-4F25-B2D7-BA6DC655D392}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\imgui">
+      <UniqueIdentifier>{FA284D6C-D2C2-4D01-8D45-B8E80355AEBC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\object">
+      <UniqueIdentifier>{0D987C4B-FA0E-4684-B633-D24F01F9532B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\renderer">
+      <UniqueIdentifier>{B973330C-FBF7-4403-934B-D98D51B22A2C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\scene">
+      <UniqueIdentifier>{D90D18DF-61CC-43EA-B8B3-B5277DA24377}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\system">
+      <UniqueIdentifier>{D0BD6E0C-0441-448B-BE95-7F78775F2ADF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\utility">
+      <UniqueIdentifier>{3B530AD2-1AED-4D85-882A-A28F140F5424}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\development">
+      <UniqueIdentifier>{78C6D770-76ED-498B-8613-1D719A2A939A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\development">
+      <UniqueIdentifier>{E1E38FB6-3823-42F9-A508-BCE586076630}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\development\CombatAnalysis.cpp"><Filter>Source\development</Filter></ClCompile>
+    <ClCompile Include="Source\development\DebugBridge.cpp"><Filter>Source\development</Filter></ClCompile>
+    <ClCompile Include="Source\development\GameVersionComparison.cpp"><Filter>Source\development</Filter></ClCompile>
+    <ClCompile Include="Source\development\ParameterRegistry.cpp"><Filter>Source\development</Filter></ClCompile>
+    <ClCompile Include="Source\system\Application.cpp"><Filter>Source\system</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\AssimpPerse.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\CpuSkinnedMesh.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\utility\SceneLighting.cpp"><Filter>Source\utility</Filter></ClCompile>
+    <ClCompile Include="Source\system\Camera.cpp"><Filter>Source\system</Filter></ClCompile>
+    <ClCompile Include="Source\utility\Collision.cpp"><Filter>Source\utility</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\DebugTuningOverlay.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui_draw.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui_impl_dx11.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui_impl_win32.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui_tables.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\imgui\imgui_widgets.cpp"><Filter>Source\imgui</Filter></ClCompile>
+		<ClCompile Include="Source\object\FieldGround.cpp"><Filter>Source\object</Filter></ClCompile>
+		<ClCompile Include="Source\object\CharacterTorchShadow.cpp"><Filter>Source\object</Filter></ClCompile>
+    <ClCompile Include="Source\object\Enemy.cpp"><Filter>Source\object</Filter></ClCompile>
+    <ClCompile Include="Source\system\Game.cpp"><Filter>Source\system</Filter></ClCompile>
+    <ClCompile Include="Source\utility\GameTuning.cpp"><Filter>Source\utility</Filter></ClCompile>
+    <ClCompile Include="Source\object\HunterPlayer.cpp"><Filter>Source\object</Filter></ClCompile>
+    <ClCompile Include="Source\system\input.cpp"><Filter>Source\system</Filter></ClCompile>
+    <ClCompile Include="Source\system\main.cpp"><Filter>Source\system</Filter></ClCompile>
+    <ClCompile Include="Source\object\Object.cpp"><Filter>Source\object</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\Renderer.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\imgui\RuntimeDebugTool.cpp"><Filter>Source\imgui</Filter></ClCompile>
+    <ClCompile Include="Source\scene\ResultScene.cpp"><Filter>Source\scene</Filter></ClCompile>
+	<ClCompile Include="Source\scene\LoadingScene.cpp"><Filter>Source\scene</Filter></ClCompile>
+    <ClCompile Include="Source\scene\Scene.cpp"><Filter>Source\scene</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\Shader.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\system\sound.cpp"><Filter>Source\system</Filter></ClCompile>
+    <ClCompile Include="Source\scene\Stage1Scene.cpp"><Filter>Source\scene</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\StaticMesh.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\PbrMaterial.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\PbrTuning.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\PbrRender.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\PbrEnvironment.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\stb_image.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\Texture.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\renderer\Texture2D.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClCompile Include="Source\scene\TitleScene.cpp"><Filter>Source\scene</Filter></ClCompile>
+    <ClCompile Include="Source\utility\utility.cpp"><Filter>Source\utility</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Header\development\CombatAnalysis.h"><Filter>Header\development</Filter></ClInclude>
+    <ClInclude Include="Header\development\DebugBridge.h"><Filter>Header\development</Filter></ClInclude>
+    <ClInclude Include="Header\development\GameVersionComparison.h"><Filter>Header\development</Filter></ClInclude>
+    <ClInclude Include="Header\development\VersionComparisonProcess.h"><Filter>Header\development</Filter></ClInclude>
+    <ClInclude Include="Header\development\ParameterRegistry.h"><Filter>Header\development</Filter></ClInclude>
+    <ClInclude Include="Header\system\Application.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\AssimpPerse.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\CpuSkinnedMesh.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\utility\SceneLighting.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\system\Camera.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\utility\Collision.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\ActorBodyCollision.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\RandomDungeon.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\DebugTuningOverlay.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imconfig.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imgui.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imgui_impl_dx11.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imgui_impl_win32.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imgui_internal.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imstb_rectpack.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imstb_textedit.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\imgui\imstb_truetype.h"><Filter>Header\imgui</Filter></ClInclude>
+		<ClInclude Include="Header\object\FieldGround.h"><Filter>Header\object</Filter></ClInclude>
+		<ClInclude Include="Header\object\DungeonTorchSet.h"><Filter>Header\object</Filter></ClInclude>
+		<ClInclude Include="Header\object\CharacterTorchShadow.h"><Filter>Header\object</Filter></ClInclude>
+    <ClInclude Include="Header\object\Enemy.h"><Filter>Header\object</Filter></ClInclude>
+    <ClInclude Include="Header\object\EnemySensing.h"><Filter>Header\object</Filter></ClInclude>
+    <ClInclude Include="Header\system\Game.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\system\SceneTransition.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\utility\GameTuning.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\PlayerTurning.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\LocomotionPhase.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\LocomotionBlendSpace.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\object\HunterPlayer.h"><Filter>Header\object</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\IndexBuffer.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\system\input.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\system\main.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\Material.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\PbrMaterial.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\PbrTuning.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\PbrRender.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\PbrEnvironment.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\Mesh.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\MeshRenderer.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\object\Object.h"><Filter>Header\object</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\Renderer.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\imgui\RuntimeDebugTool.h"><Filter>Header\imgui</Filter></ClInclude>
+    <ClInclude Include="Header\scene\ResultScene.h"><Filter>Header\scene</Filter></ClInclude>
+	<ClInclude Include="Header\scene\LoadingScene.h"><Filter>Header\scene</Filter></ClInclude>
+    <ClInclude Include="Header\scene\Scene.h"><Filter>Header\scene</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\Shader.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\system\sound.h"><Filter>Header\system</Filter></ClInclude>
+    <ClInclude Include="Header\scene\Stage1Scene.h"><Filter>Header\scene</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\StaticMesh.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\stb_image.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\Texture.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\Texture2D.h"><Filter>Header\renderer</Filter></ClInclude>
+    <ClInclude Include="Header\scene\TitleScene.h"><Filter>Header\scene</Filter></ClInclude>
+    <ClInclude Include="Header\utility\utility.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\renderer\VertexBuffer.h"><Filter>Header\renderer</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Shader\common.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\litTexturePS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\pbrShadowAlphaPS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\pbrScreenEffectsPS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\wallPbrPointLightsPS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\wallCullPointLightsPS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\litTextureVS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\dungeonWallVS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\dungeonWallShadowVS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\shadowDepthVS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\unlitTexturePS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\stageExteriorPS.hlsl"><Filter>Shader</Filter></FxCompile>
+    <FxCompile Include="Shader\bossFogPS.hlsl"><Filter>Shader</Filter></FxCompile>
+		<FxCompile Include="Shader\unlitTextureVS.hlsl"><Filter>Shader</Filter></FxCompile>
+		<FxCompile Include="Shader\characterTorchShadowVS.hlsl"><Filter>Shader</Filter></FxCompile>
+		<FxCompile Include="Shader\characterTorchShadowPS.hlsl"><Filter>Shader</Filter></FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\utility\PlayerPoseAnimation.cpp"><Filter>Source\utility</Filter></ClCompile>
+    <ClCompile Include="Source\scene\AnimationEditorScene.cpp"><Filter>Source\scene</Filter></ClCompile>
+    <ClInclude Include="Header\utility\PlayerPoseAnimation.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\EnemyAnimationAssets.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\PoseGizmoMath.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\SwordTrajectory.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Source\renderer\SwordTrajectoryPose.inl"><Filter>Source\renderer</Filter></ClInclude>
+    <ClInclude Include="Source\renderer\DirectionalFootPlant.inl"><Filter>Source\renderer</Filter></ClInclude>
+    <ClInclude Include="Source\renderer\LocomotionBlendSpacePose.inl"><Filter>Source\renderer</Filter></ClInclude>
+    <ClInclude Include="Source\scene\AnimationWorkshopTrajectory.inl"><Filter>Source\scene</Filter></ClInclude>
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryChecks.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryCapture.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryInput.inl" />
+    <ClInclude Include="Tools\Validation\WorkshopTrajectoryInputResults.inl" />
+    <ClInclude Include="Source\scene\AnimationWorkshopGizmo.inl"><Filter>Source\scene</Filter></ClInclude>
+    <ClInclude Include="Tools\Validation\WorkshopGizmoChecks.inl" />
+    <ClInclude Include="Tools\Validation\BlendSpaceReview.inl" />
+    <ClInclude Include="Header\utility\PlayerModelAssets.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\MainPlayerMotionPaths.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\AnimationTransition.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\PlayerCombo.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\AnimationDeadBlend.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\AnimationTimeMap.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\PlayerDefense.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\SwordImpactShake.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\scene\AnimationEditorScene.h"><Filter>Header\scene</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Source\object\Attack1FullBody.inl"><Filter>Source\object</Filter></None>
+    <None Include="Shader\pointLightLimits.hlsli"><Filter>Shader</Filter></None>
+    <None Include="Source\renderer\Attack1FullBodyPose.inl"><Filter>Source\renderer</Filter></None>
+  </ItemGroup>
+  <ItemGroup><ClCompile Include="Source\object\BloodEffect.cpp"><Filter>Source\object</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="Source\object\WeaponContactEffect.cpp"><Filter>Source\object</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClInclude Include="Header\object\WeaponContactEffect.h"><Filter>Header\object</Filter></ClInclude><ClInclude Include="Header\utility\WeaponContact.h"><Filter>Header\utility</Filter></ClInclude><ClInclude Include="Header\utility\PlayerGrounding.h"><Filter>Header\utility</Filter></ClInclude><ClInclude Include="Header\utility\WeaponImpactAudio.h"><Filter>Header\utility</Filter></ClInclude></ItemGroup>
+  <ItemGroup><FxCompile Include="Shader\weaponSparkPS.hlsl"><Filter>Shader</Filter></FxCompile></ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\renderer\AttackMotionBlur.cpp"><Filter>Source\renderer</Filter></ClCompile>
+    <ClInclude Include="Header\renderer\AttackMotionBlur.h"><Filter>Header\renderer</Filter></ClInclude>
+    <FxCompile Include="Shader\attackMotionBlurPS.hlsl"><Filter>Shader</Filter></FxCompile>
+  </ItemGroup>
+  <ItemGroup><ClInclude Include="Header\object\BloodEffect.h"><Filter>Header\object</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="Header\utility\BloodSimulation.h"><Filter>Header\utility</Filter></ClInclude>
+    <ClInclude Include="Header\utility\BodyBloodSurface.h"><Filter>Header\utility</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="Header\utility\SurfaceCollision.h"><Filter>Header\utility</Filter></ClInclude></ItemGroup>
+  <ItemGroup><FxCompile Include="Shader\bloodPS.hlsl"><Filter>Shader</Filter></FxCompile></ItemGroup>
+  <ItemGroup><None Include="Shader\bloodMask.hlsli"><Filter>Shader</Filter></None></ItemGroup>
+  <ItemGroup><None Include="Shader\modelPbr.hlsli"><Filter>Shader</Filter></None></ItemGroup>
+  <ItemGroup><FxCompile Include="Shader\previewClayVS.hlsl"><Filter>Shader</Filter></FxCompile><FxCompile Include="Shader\previewClayPS.hlsl"><Filter>Shader</Filter></FxCompile></ItemGroup>
+</Project>

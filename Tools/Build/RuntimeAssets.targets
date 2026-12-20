@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Keep runtime files independent from source files: no hardlinks or mirroring.
+       An MSBuild Build also checks assets when compilation/linking were skipped. -->
+  <Target Name="CopyRuntimeAssets" AfterTargets="Build"
+          Condition="'$(Platform)' == 'x64' and ('$(Configuration)' == 'Debug' or '$(Configuration)' == 'Release') and '$(DesignTimeBuild)' != 'true'">
+    <Error Condition="'$(ProjectDir)' == '' or '$(OutDir)' == ''"
+           Text="Runtime asset copying requires ProjectDir and OutDir." />
+    <PropertyGroup>
+      <_RuntimeSourceDir>$([MSBuild]::NormalizeDirectory('$(ProjectDir)'))</_RuntimeSourceDir>
+      <_RuntimeOutputDir>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '$(OutDir)'))</_RuntimeOutputDir>
+      <_RuntimeAssimpName Condition="'$(Configuration)' == 'Debug'">assimp-vc143-mtd.dll</_RuntimeAssimpName>
+      <_RuntimeAssimpName Condition="'$(Configuration)' == 'Release'">assimp-vc143-mt.dll</_RuntimeAssimpName>
+    </PropertyGroup>
+    <!-- In particular, never delete the source Debug DLL during a Release build. -->
+    <Error Condition="'$(_RuntimeSourceDir)' == '$(_RuntimeOutputDir)'"
+           Text="OutDir must not be the project source directory." />
+    <ItemGroup>
+      <!-- Authoring originals and comparison videos stay in the project; the
+           game loads FBX/textures, not .blend backups or motion-review MP4s. -->
+      <_RuntimeAsset Include="$(_RuntimeSourceDir)assets\**\*"
+        Exclude="$(_RuntimeSourceDir)assets\CharacterOutput\**\*.blend;$(_RuntimeSourceDir)assets\CharacterOutput\**\*.blend1;$(_RuntimeSourceDir)assets\CharacterOutput\**\*.mp4;$(_RuntimeSourceDir)assets\CharacterOutput\**\Calibration\**\*" />
+      <_RuntimeShader Include="$(_RuntimeSourceDir)Shader\**\*" />
+    </ItemGroup>
+    <!-- Skip only when size AND modification time match; new/missing files copy too. -->
+    <Copy SourceFiles="@(_RuntimeAsset)" DestinationFiles="@(_RuntimeAsset->'$(_RuntimeOutputDir)assets\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" OverwriteReadOnlyFiles="true"
+          UseHardlinksIfPossible="false" UseSymbolicLinksIfPossible="false" />
+    <Copy SourceFiles="@(_RuntimeShader)" DestinationFiles="@(_RuntimeShader->'$(_RuntimeOutputDir)Shader\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" OverwriteReadOnlyFiles="true"
+          UseHardlinksIfPossible="false" UseSymbolicLinksIfPossible="false" />
+    <Copy SourceFiles="$(_RuntimeSourceDir)$(_RuntimeAssimpName)" DestinationFiles="$(_RuntimeOutputDir)$(_RuntimeAssimpName)"
+          SkipUnchangedFiles="true" OverwriteReadOnlyFiles="true"
+          UseHardlinksIfPossible="false" UseSymbolicLinksIfPossible="false" />
+    <Delete Files="$(_RuntimeOutputDir)assimp-vc143-mtd.dll"
+            Condition="'$(Configuration)' == 'Release' and Exists('$(_RuntimeOutputDir)assimp-vc143-mtd.dll')" />
+  </Target>
+</Project>
